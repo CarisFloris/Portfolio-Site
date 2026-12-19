@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floris Caris</title>
+  <link id="favicon" rel="icon" type="image/png" href="Afbeeldingen/FlorisCaris-Logo-Black.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet" />
+  <script>
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const favicon = document.getElementById('favicon');
+    function updateFavicon(isDark) {
+      if (favicon) {
+        favicon.href = isDark ? 'Images/FlorisCaris-Logo-White.png' : 'Images/FlorisCaris-Logo-Black.png';
+      }
+    }
+
+    updateFavicon(media.matches);
+    media.addEventListener('change', (e) => updateFavicon(e.matches));
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet"> 
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="Navbar">
+    <div class="NavbarInner">
+      <a href="index.html" class="NavbarLogoLink">
+        <img src="Images/FlorisCaris-Logo-Black.png" alt="Floris Caris Logo" class="FlorisCarisLogoNavbar">
+      </a>
+
+      <div class="NavLinks">
+        <a class="HomeNavbar" href="index.html" data-translate="nav_home">Home</a>
+        <a class="ProjectsNavbar" href="Projects.html" data-translate="nav_projects">Projects</a>
+        <a class="AboutNavbar" href="About.html" data-translate="nav_about">About</a>
+        <a class="SkillNavbar" href="Skills.html" data-translate="nav_skills">Skills</a>
+        <a class="ContactNavbar" href="Diplomas.html" data-translate="nav_diploma">Diplomas</a>
+        <a class="ContactNavbar" href="Contact.html" data-translate="nav_contact">Contact</a>
+      </div>
+
+      <div class="NavActions">
+        <button id="lang-toggle" type="button">NL | EN | ES</button>
+        <a href="Contact.html" class="LetsTalkNavbar">
+          <span class="letstalkNavbar" data-translate="nav_lets_talk">Let's Talk →</span>
+        </a>
+      </div>
+    </div>
+    <hr class="NavbarHR">
+  </nav>
+
+  <main class="PageContainer">
+    <section class="HeroSection">
+      <div class="HalloUitleg">
+        <h4 class="DeveloperAndMaker" data-translate="hero_role">Developer & Maker</h4>
+        <h1 class="HiFloris"><span data-translate="hero_hi">Hi, I'm</span> <span style="color: #AD522E;" class="WelcomeFloris">Floris.</span></h1>
+        <h2 class="DigitalPhysicalSolutions" data-translate="hero_headline">I build digital & physical solutions.</h2>
+        <p class="HalloUitlegInfo" data-translate="hero_info">I'm a developer and maker who loves building across web, mobile, and hardware. From websites to Arduino experiments, I enjoy turning rough ideas into real, working projects.</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="hero-blob" viewBox="0 0 620 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M168 62C225 18 295 88 368 78C441 68 518 22 562 84C606 146 534 218 548 292C562 366 614 422 558 474C502 526 426 456 346 476C266 496 218 542 142 502C66 462 114 404 62 356C10 308 -14 252 38 198C90 144 111 106 168 62Z"
+            fill="#AD522E"
+            fill-opacity="0.82"
+          />
+        </svg>
+      
+        <svg class="hero-doodle hero-doodle--top-left" viewBox="0 0 60 60" fill="none">
+          <path d="M12 42C16 26 28 16 44 12" stroke="#3B4236" stroke-width="3" stroke-linecap="round" />
+          <path d="M22 48C26 35 35 26 48 22" stroke="#3B4236" stroke-width="3" stroke-linecap="round" />
+        </svg>
+      
+        <svg class="hero-doodle hero-doodle--bottom" viewBox="0 0 90 40" fill="none">
+          <path d="M8 12C22 32 46 32 52 18C56 9 44 6 42 15C40 26 62 32 82 22" stroke="#3B4236" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+      
+        <svg class="hero-doodle hero-doodle--right" viewBox="0 0 60 70" fill="none">
+          <path d="M10 22L38 10" stroke="#AD522E" stroke-width="3" stroke-linecap="round" />
+          <path d="M14 36L48 34" stroke="#AD522E" stroke-width="3" stroke-linecap="round" />
+          <path d="M12 50L40 58" stroke="#AD522E" stroke-width="3" stroke-linecap="round" />
+        </svg>
+      
+        <div class="hero-card hero-card--top">
+          <div class="hero-card__placeholder"></div>
+        </div>
+      
+        <div class="hero-card hero-card--left">
+          <div class="hero-card__placeholder"></div>
+        </div>
+      
+        <div class="hero-card hero-card--bottom">
+          <div class="hero-card__placeholder"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="corner-shape" aria-hidden="true">
+      <svg viewBox="0 0 240 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M55 0C62 42 108 68 122 118C136 168 178 202 240 212V0H55Z" fill="#DDD2C1"/>
+      </svg>
+    </div>
+
+    <section class="AboutMe">
+      <div class="SectionHeader">
+        <h3 class="AboutMeSubtitle" data-translate="about_subtitle">Who am I?</h3>
+        <h2 class="AboutMeTitle" data-translate="about_title">About Me</h2>
+      </div>
+
+      <div class="SectionContent">
+        <p class="AboutMeDescription" data-translate="about_desc_1">My passion for programming and software development started early. While others only play games or use apps, I want to understand how the logic behind it works and build it myself from scratch.</p>
+        <p class="AboutMeDescription2" data-translate="about_desc_2">I don’t believe you have to wait for diplomas to make awesome things. By simply doing, failing, fixing bugs, and persevering, I learn to code faster and design better systems every day.</p>
+        
+        <div class="AboutMeInfo">
+          <div class="StatRow">
+            <span class="StatNumber">2</span>
+            <p class="AboutMeInfoAgeInfo" data-translate="stat_experience">years experience of coding things</p>
+          </div>
+          <hr class="AboutMeHR">
+          <div class="StatRow">
+            <span class="StatNumber">2</span>
+            <p class="AboutMeInfoDiplomasInfo" data-translate="stat_certifications">FreeCodeCamp certifications in Responsive Web Design</p>
+          </div>
+          <hr class="AboutMeHR">
+          <div class="StatRow">
+            <span class="StatNumber">∞</span>
+            <p class="AboutMeInfoDiplomasInfo" data-translate="stat_curiosity">curiosity for how things work — in code and in hardware</p>
+          </div>
+          <hr class="AboutMeHR">
+        </div>
+      </div>
+    </section>
+
+    <section class="ProjectsIveBuild">
+      <div class="SectionHeader">
+        <h3 class="ProjectsSubtitle" data-translate="projects_subtitle">Selected Work</h3>
+        <h2 class="ProjectsTitle" data-translate="projects_title">Projects I've Build</h2>
+      </div>
+
+      <div class="SectionContent">
+        <div class="ProjectFilters">
+          <button class="ProjectsAllWork" data-translate="filter_all">All</button>
+          <button class="ProjectsWebBackend" data-translate="filter_web">Web & Backend</button>
+          <button class="ProjectsMobile" data-translate="filter_mobile">Mobile</button>
+          <button class="ProjectsHardware" data-translate="filter_hardware">Hardware</button>
+        </div>
+
+        <h1 class="WerkTitle" data-translate="priccy_title">Priccy - Smart Price Comparison</h1>
+        <p class="AboutMeDescription" data-translate="priccy_desc">Built a React Native mobile app to help Dutch users compare supermarket prices. Developed a custom Python backend scraper and REST API to aggregate data across multiple retailers daily.</p>
+
+        <div class="ProjectLanguage">
+          <div class="PriccyReactNative">
+            <img src="Svg/react.svg" alt="React" class="PriccyReactNativeIcon">
+            <p class="PriccyReactNativeText">React Native</p>
+          </div>
+          <div class="PriccyPython">
+            <img src="Svg/python.svg" alt="Python" class="PriccyPythonIcon">
+            <p class="PriccyPythonText">Python</p>
+          </div>
+        </div>
+
+        <div class="ProjectActions">
+          <button class="PriccyLiveWork" data-translate="btn_live_project">View live project →</button>
+          <button class="PriccySourceCode" data-translate="btn_source_code">Source code →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="Translation/translate.js"></script>
+</body>
+</html>

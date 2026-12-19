@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medieval Leiden — Floris Caris</title>
+  <link id="favicon" rel="icon" type="image/png" href="../Images/FlorisCaris-Logo-Black.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet" />
+  <script>
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const favicon = document.getElementById('favicon');
+    function updateFavicon(isDark) {
+      if (favicon) {
+        favicon.href = isDark ? '../Images/FlorisCaris-Logo-White.png' : '../Images/FlorisCaris-Logo-Black.png';
+      }
+    }
+
+    updateFavicon(media.matches);
+    media.addEventListener('change', (e) => updateFavicon(e.matches));
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet"> 
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav class="Navbar">
+    <div class="NavbarInner">
+      <a href="../index.html" class="NavbarLogoLink">
+        <img src="../Images/FlorisCaris-Logo-Black.png" alt="Floris Caris Logo" class="FlorisCarisLogoNavbar">
+      </a>
+
+      <div class="NavLinks">
+        <a class="HomeNavbar" href="../index.html" data-translate="nav_home">Home</a>
+        <a class="ProjectsNavbar ActiveNavLink" href="../Projects.html" data-translate="nav_projects">Projects</a>
+        <a class="AboutNavbar" href="../About.html" data-translate="nav_about">About</a>
+        <a class="SkillNavbar" href="../Skills.html" data-translate="nav_skills">Skills</a>
+        <a class="ContactNavbar" href="Diplomas.html" data-translate="nav_contact">Diplomas</a>
+        <a class="ContactNavbar" href="../Contact.html" data-translate="nav_contact">Contact</a>
+      </div>
+
+      <div class="NavActions">
+        <button id="lang-toggle" type="button">NL | EN</button>
+        <a href="../Contact.html" class="LetsTalkNavbar">
+          <span class="letstalkNavbar" data-translate="nav_lets_talk">Let's Talk →</span>
+        </a>
+      </div>
+    </div>
+    <hr class="NavbarHR">
+  </nav>
+
+  <main class="PageContainer">
+    <div class="SectionHeader">
+      <p class="SkillWhatIWorkWith">About my project</p>
+      <h1 class="SkillTitle">Medieval Leiden</h1>
+    </div>
+
+    <div>
+      <p class="MedievalLeidenProjectOverview">Project Overview & Why I built it</p>
+      <p class="MedievalLeidenProjectKeyDetails">I created Medieval Leiden (Middeleeuwen Leiden) around June 2026. My goal was to turn the history of Leiden during the Middle Ages into an interactive web experience rather than just a static report. Using leaflet and OpenStreetMap, I built a custom interactive map of leiden featuring numberd historical pins that visitors can explore to read about key medieval landmarks accross the city.</p>
+      <p class="MedievalLeidenProjectFeatured">Featured Medieval Landmarks on the Map</p>
+      <p class="MedievalLeidenProjectFeaturedText">The website highlights six historical locations in Leiden, combining achitectural background with stories of the Middle Ages:</p>
+    <div>
+      <p class="MedievalLeidenJeruzalemhofje">1. Jeruzalemhofje:</p>
+      <p class="MedievalLeidenJeruzalemhofjeText">Founded on May 16, 1467, by Wouter IJsbrandzoon after his pilgrimage to Jerusalem as a tribute to God and the 12 apostles. Originally built with 13 small houses for poorer men—making it unique in the Netherlands at the time—women were only allowed to live there to care for their husbands and had to leave once widowed.</p>
+    </div>
+    <div class="MedievalLeidenProject2">
+      <p class="MedievalLeidenHortusBotanicus">2. Hortus Botanicus:</p>
+      <p class="MedievalLeidenJeruzalemhofjeText">Shortly after Leiden University was founded, medical students needed a botanical garden. After 3 years of deliberation over scarce space behind the Academy Building on the Rapenburg, the city council granted permission on February 9, 1590, the official founding date of the Hortus Botanicus Leiden.</p>
+    </div>
+    <div class="MedievalLeidenProject3">
+      <p class="MedievalLeidenGravensteen">3. Gravensteen:</p>
+      <p class="MedievalLeidenJeruzalemhofjeText">Located at the Pieterskerkhof, this stone building became a prison in 1463. Its oldest section features a stone tower with a basement cell where escape was nearly impossible, guarded by a surrounding moat and accessible only through a hatch in the vault. Today, the building is part of the university.</p>
+    </div>
+    <div class="MedievalLeidenProject4">
+      <p class="MedievalLeidenSintPieterskerk">4. Sint-Pieterskerk:</p>
+      <p class="MedievalLeidenJeruzalemhofjeText">Leiden's oldest church and the historic heart of the city, whose keys are reflected in Leiden's coat of arms. Originally established around 1121 as a court chapel for the Counts of Holland—where Count Floris V was baptized—it later grew into a parish church, with major construction on the current building lasting from 1390 until 1572.</p>
+    </div>
+    <div class="MedievalLeidenProject5">
+      <p class="MedievalLeidenSintPieterskerk">5. Hooglandse kerk:</p>
+      <p class="MedievalLeidenJeruzalemhofjeText">Leiden's oldest church monument located in the old center of Leiden, forming part of the city's medieval heritage alongside the nearby Burcht.</p>
+    </div>
+    <div class="MedievalLeidenProject6">
+      <p class="MedievalLeidenBurcht">6. De Burcht:</p>
+      <p class="MedievalLeidenJeruzalemhofjeText">Leiden's oldest structure, starting as an artificial mound raised in the 9th and 10th centuries for protection against flooding from the Rhine (Rijn). Later fortified with an 11th-century stone ring wall, it was overseen by a viscount (Burggraaf) before being sold to the city in 1650 and turned into a public park.</p>
+    </div>
+    </div>
+
+    <a href="https://middeleeuwenleiden.neocities.org/" target="_blank" class="LetsTalkNavbar">
+      <span class="letstalkNavbar" data-translate="nav_lets_talk">Visit the site →</span>
+    </a>
+
+    <img src="../Images/ProjectFoto's/MiddeleeuwenLeiden/MedievalLeiden.png" alt="MiddeleeuwenSitePhoto1" class="MedievalLeidenFoto1">
+    <img src="../Images/ProjectFoto's/MiddeleeuwenLeiden/MedievalLeidenJeruzalemHofje.png" alt="MiddeleeuwenSitePhoto2" class="MedievalLeidenFoto2">
+    <img src="../Images/ProjectFoto's/MiddeleeuwenLeiden/MedievalLeidenGravensteen.png" alt="MiddeleeuwenSitePhoto3" class="MedievalLeidenFoto3">
+    <img src="../Images/ProjectFoto's/MiddeleeuwenLeiden/MedievalLeidenSint-Pieterskerk.png" alt="MiddeleeuwenSitePhoto4" class="MedievalLeidenFoto4">
+    <img src="../Images/ProjectFoto's/MiddeleeuwenLeiden/MedievalLeidenHooglandseKerk.png" alt="MiddeleeuwenSitePhoto5" class="MedievalLeidenFoto5">
+    <img src="../Images/ProjectFoto's/MiddeleeuwenLeiden/MedievalLeidenBurcht.png" alt="MiddeleeuwenSitePhoto6" class="MedievalLeidenFoto6">
+  </main>
+
+  <script src="../Translation/translate.js"></script>
+</body>
+</html>

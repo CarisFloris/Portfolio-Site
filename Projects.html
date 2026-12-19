@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Floris Caris</title>
+  <link id="favicon" rel="icon" type="image/png" href="Afbeeldingen/FlorisCaris-Logo-Black.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet" />
+  <script>
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const favicon = document.getElementById('favicon');
+    function updateFavicon(isDark) {
+      if (favicon) {
+        favicon.href = isDark ? 'Images/FlorisCaris-Logo-White.png' : 'Images/FlorisCaris-Logo-Black.png';
+      }
+    }
+
+    updateFavicon(media.matches);
+    media.addEventListener('change', (e) => updateFavicon(e.matches));
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet"> 
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="Navbar">
+    <div class="NavbarInner">
+      <a href="index.html" class="NavbarLogoLink">
+        <img src="Images/FlorisCaris-Logo-Black.png" alt="Floris Caris Logo" class="FlorisCarisLogoNavbar">
+      </a>
+
+      <div class="NavLinks">
+        <a class="HomeNavbar" href="index.html" data-translate="nav_home">Home</a>
+        <a class="ProjectsNavbar ActiveNavLink" href="Projects.html" data-translate="nav_projects">Projects</a>
+        <a class="AboutNavbar" href="About.html" data-translate="nav_about">About</a>
+        <a class="SkillNavbar" href="Skills.html" data-translate="nav_skills">Skills</a>
+        <a class="ContactNavbar" href="Diplomas.html" data-translate="nav_contact">Diplomas</a>
+        <a class="ContactNavbar" href="Contact.html" data-translate="nav_contact">Contact</a>
+      </div>
+
+      <div class="NavActions">
+        <button id="lang-toggle" type="button">NL | EN</button>
+        <a href="Contact.html" class="LetsTalkNavbar">
+          <span class="letstalkNavbar" data-translate="nav_lets_talk">Let's Talk →</span>
+        </a>
+      </div>
+    </div>
+    <hr class="NavbarHR">
+  </nav>
+
+  <main class="PageContainer">
+    <p class="language" data-translate="AppearDiggentLanguage">*Some projects apear in a different language*</p>
+    <div class="Projects">
+      <article class="Project1">
+        <div class="Project1Icon">
+          <img src="Images/ProjectFoto's/MiddeleeuwenLeiden/MedievalLeiden.png" alt="Medieval Leiden" class="MedievalLeidenFoto">
+        </div>
+        <h1 class="TitleTemplateProject1" data-translate="MedievalLeiden">Medieval Leiden</h1>
+        <p class="TextTemplateProject1" data-translate="MedievalLeidenInfo">Medieval Leiden is a project about the history of Leiden in the Netherlands during the Middle Ages.</p>
+        <a class="DiscoverMore" href="Projecten/MedievalLeiden.html">Discover More</a>
+      </article>
+
+      <article class="Project2">
+        <div class="Project2Icon">
+          
+        </div>
+        <h1 class="TitleTemplateProject2">StelloFM</h1>
+        <p class="TextTemplateProject2">StelloFM is a dutch radio station where you can listen to music.</p>
+        <a class="DiscoverMore2" href="/Projecten/StelloFM.html">Discover More</a>
+      </article>
+    </div>
+  </main>
+
+  <script src="Translation/translate.js"></script>
+</body>
+</html>

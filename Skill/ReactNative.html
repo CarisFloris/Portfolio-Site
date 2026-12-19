@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills — Floris Caris</title>
+  <link id="favicon" rel="icon" type="image/png" href="../Afbeeldingen/FlorisCaris-Logo-Black.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet" />
+  <script>
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const favicon = document.getElementById('favicon');
+    function updateFavicon(isDark) {
+      if (favicon) {
+        favicon.href = isDark ? '../Images/FlorisCaris-Logo-White.png' : '../Images/FlorisCaris-Logo-Black.png';
+      }
+    }
+
+    updateFavicon(media.matches);
+    media.addEventListener('change', (e) => updateFavicon(e.matches));
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet"> 
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav class="Navbar">
+    <div class="NavbarInner">
+      <a href="index.html" class="NavbarLogoLink">
+        <img src="../Images/FlorisCaris-Logo-Black.png" alt="Floris Caris Logo" class="FlorisCarisLogoNavbar">
+      </a>
+
+      <div class="NavLinks">
+        <a class="HomeNavbar" href="../index.html" data-translate="nav_home">Home</a>
+        <a class="ProjectsNavbar" href="../Projects.html" data-translate="nav_projects">Projects</a>
+        <a class="AboutNavbar" href="../About.html" data-translate="nav_about">About</a>
+        <a class="SkillNavbar ActiveNavLink" href="../Skills.html" data-translate="nav_skills">Skills</a>
+        <a class="ContactNavbar" href="Diplomas.html" data-translate="nav_contact">Diplomas</a>
+        <a class="ContactNavbar" href="../Contact.html" data-translate="nav_contact">Contact</a>
+      </div>
+
+      <div class="NavActions">
+        <button id="lang-toggle" type="button">NL | EN</button>
+        <a href="../Contact.html" class="LetsTalkNavbar">
+          <span class="letstalkNavbar" data-translate="nav_lets_talk">Let's Talk →</span>
+        </a>
+      </div>
+    </div>
+    <hr class="NavbarHR">
+  </nav>
+
+  <main>
+    <a href="/Skills.html"><button class="GoBackSkill">Go back →</button></a>
+    <h1 class="htmlAndCssSkillInfoPage">React Native</h1>
+    <img src="/Svg/react.svg" class="HtmlSvg">
+    <hr class="SkillHR">
+    <img src="/Svg/StarRating/star-rate-full.svg" class="StarRatingFullHTMLCSS1outof5">
+    <img src="/Svg/StarRating/star-rate-full.svg" class="StarRatingFullHTMLCSS2outof5">
+    <img src="/Svg/StarRating/star-rate-full.svg" class="StarRatingFullHTMLCSS3outof5">
+    <img src="/Svg/StarRating/star-rate-full.svg" class="StarRatingFullHTMLCSS4outof5">
+    <img src="/Svg/StarRating/star-rating-empty.svg" class="StarRatingFullHTMLCSS4half5outof5">
+
+    <h1 class="htmlAndCssSkillMade">Projects made with this</h1>
+    <p class="HtmlAndCssSkillPortfolio">● Priccy</p>
+
+    <h1 class="htmlAndCssSkillLearned">Why i learned this</h1>
+    <p class="HtmlAndCssSkillLearnedInfo">I wanted to make my own apps so I learned this.</p>
+  </main>
+
+  <script src="Translation/translate.js"></script>
+</body>
+</html>

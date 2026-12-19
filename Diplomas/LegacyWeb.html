@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills — Floris Caris</title>
+  <link id="favicon" rel="icon" type="image/png" href="Afbeeldingen/FlorisCaris-Logo-Black.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet" />
+  <script>
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const favicon = document.getElementById('favicon');
+    function updateFavicon(isDark) {
+      if (favicon) {
+        favicon.href = isDark ? '../Images/FlorisCaris-Logo-White.png' : '../Images/FlorisCaris-Logo-Black.png';
+      }
+    }
+
+    updateFavicon(media.matches);
+    media.addEventListener('change', (e) => updateFavicon(e.matches));
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet"> 
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav class="Navbar">
+    <div class="NavbarInner">
+      <a href="../index.html" class="NavbarLogoLink">
+        <img src="../Images/FlorisCaris-Logo-Black.png" alt="Floris Caris Logo" class="FlorisCarisLogoNavbar">
+      </a>
+
+      <div class="NavLinks">
+        <a class="HomeNavbar" href="../index.html" data-translate="nav_home">Home</a>
+        <a class="ProjectsNavbar" href="../Projects.html" data-translate="nav_projects">Projects</a>
+        <a class="AboutNavbar" href="../About.html" data-translate="nav_about">About</a>
+        <a class="SkillNavbar ActiveNavLink" href="../Skills.html" data-translate="nav_skills">Skills</a>
+        <a class="ContactNavbar" href="Diplomas.html" data-translate="nav_contact">Diplomas</a>
+        <a class="ContactNavbar" href="../Contact.html" data-translate="nav_contact">Contact</a>
+      </div>
+
+      <div class="NavActions">
+        <button id="lang-toggle" type="button">NL | EN</button>
+        <a href="../Contact.html" class="LetsTalkNavbar">
+          <span class="letstalkNavbar" data-translate="nav_lets_talk">Let's Talk →</span>
+        </a>
+      </div>
+    </div>
+    <hr class="NavbarHR">
+  </nav>
+
+  <main class="PageContainer">
+    <div class="Skills">
+      <p class="SkillWhatIWorkWith" data-translate="WhatIWorkWith">Some things about</p>
+      <h1 class="SkillTitle" data-translate="SkillsSkill">Legacy Responsive Web Design</h1>
+    </div>
+
+    <div>
+        <p class="LegacyResponsiveWebDesignTitle">Why I did this</p>
+        <p class="LegacyResponsiveWebDesignKeyDetails">I did this because i wanted to make sites my own and not ask ai every time. I thought i needed to get many diplomas before i can make somthing that looks good and the code is clean, I was hardly wrong. You dont need diplomas to make somthing cool and show it to others by simply doing, fixing bugs and dont give up. You can make butifull things.</p>
+    </div>
+    <div>
+        <a href="https://www.freecodecamp.org/certification/floriscaris/responsive-web-design" target="_blank" class="LetsTalkNavbar">
+            <span class="letstalkNavbar" data-translate="nav_lets_talk">View my diploma →</span>
+        </a>
+        <a href="https://www.freecodecamp.org/learn/responsive-web-design-v9/" target="_blank" class="LetsTalkNavbar">
+            <span class="letstalkNavbar" data-translate="nav_lets_talk">Get your own →</span>
+        </a>
+    </div>
+
+    <div>
+        <img src="../Images/DiplomaFoto's/LegacyResponsiveWeb.png" href="LegacyResponsiveWeb" class="LegacyDiplomaPhoto">
+    </div>
+  </main>
+
+  <script src="Translation/translate.js"></script>
+</body>
+</html>
