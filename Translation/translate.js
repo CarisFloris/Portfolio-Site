@@ -1,6 +1,6 @@
 const STORAGE_KEY = "site_lang";
 const JSON_PATH = "Translation/translation.json";
-const SUPPORTED_LANGS = ["nl", "en", "es"];
+const SUPPORTED_LANGS = ["nl", "en", "es", "fr"];
 
 let translations = null;
 
@@ -23,6 +23,7 @@ function detectInitialLanguage() {
   const browserLang = (navigator.language || "en").toLowerCase();
   if (browserLang.startsWith("nl")) return "nl";
   if (browserLang.startsWith("es")) return "es";
+  if (browserLang.startsWith("fr")) return "fr";
   return "en";
 }
 
@@ -48,14 +49,14 @@ function updateToggleButton(currentLang) {
   const btn = document.getElementById("lang-toggle");
   if (!btn) return;
 
-  if (currentLang === "nl") {
-    btn.textContent = "NL | EN | ES";
-  } else if (currentLang === "en") {
-    btn.textContent = "EN | NL | ES";
-  } else {
-    btn.textContent = "ES | NL | EN";
-  }
+  const labels = {
+    nl: "NL | EN | ES | FR",
+    en: "EN | NL | ES | FR",
+    es: "ES | NL | EN | FR",
+    fr: "FR | NL | EN | ES"
+  };
 
+  btn.textContent = labels[currentLang] || labels.nl;
   btn.setAttribute("data-active-lang", currentLang);
 }
 
